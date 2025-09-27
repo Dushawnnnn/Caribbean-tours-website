@@ -1,0 +1,234 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Caribbean Tours</title>
+    <style>
+        /* Global Styles */
+        body {
+            font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+            margin: 0;
+            padding: 0;
+            background-color: #e0f7fa;
+            color: #023e8a;
+        }
+
+        a {
+            text-decoration: none;
+        }
+
+        /* Header */
+        header {
+            background: linear-gradient(to right, #00c6ff, #0072ff);
+            color: white;
+            text-align: center;
+            padding: 40px 20px;
+            position: relative;
+        }
+
+        header img {
+            width: 160px;
+            margin-bottom: 10px;
+        }
+
+        header h1 {
+            font-size: 2.5rem;
+            margin: 0;
+        }
+
+        /* Navigation */
+        nav {
+            display: flex;
+            justify-content: center;
+            background-color: #023e8a;
+        }
+
+        nav a {
+            color: white;
+            padding: 15px 25px;
+            display: block;
+            font-weight: bold;
+            transition: background-color 0.3s, color 0.3s;
+        }
+
+        nav a:hover {
+            background-color: #0077b6;
+            color: #ffdd00;
+        }
+
+        /* Container */
+        .container {
+            max-width: 1200px;
+            margin: auto;
+            padding: 40px 20px;
+        }
+
+        /* Sections */
+        section {
+            padding: 40px 20px;
+            margin-bottom: 30px;
+            border-radius: 12px;
+            background-color: rgba(255, 255, 255, 0.9);
+            box-shadow: 0 4px 10px rgba(0,0,0,0.1);
+            transition: transform 0.3s;
+        }
+
+        section:hover {
+            transform: translateY(-5px);
+        }
+
+        h2 {
+            color: #0077b6;
+            font-size: 2rem;
+            margin-bottom: 20px;
+            border-bottom: 2px solid #00c6ff;
+            display: inline-block;
+            padding-bottom: 5px;
+        }
+
+        ul {
+            list-style: disc inside;
+            line-height: 1.8;
+        }
+
+        /* Footer */
+        footer {
+            background-color: #0072ff;
+            color: white;
+            text-align: center;
+            padding: 20px;
+            font-size: 0.9rem;
+        }
+
+        footer a {
+            color: #ffdd00;
+            font-weight: bold;
+        }
+
+        /* Button Style */
+        .btn {
+            display: inline-block;
+            background-color: #00c6ff;
+            color: #023e8a;
+            padding: 10px 20px;
+            border-radius: 25px;
+            font-weight: bold;
+            margin-top: 10px;
+            transition: background-color 0.3s;
+        }
+
+        .btn:hover {
+            background-color: #0072ff;
+            color: white;
+        }
+
+        /* Responsive */
+        @media (max-width: 768px) {
+            header h1 {
+                font-size: 2rem;
+            }
+            nav {
+                flex-direction: column;
+            }
+            nav a {
+                text-align: center;
+            }
+        }
+    </style>
+</head>
+<body>
+
+    <!-- Header -->
+    <header>
+        <img src="caribbean-tours-logo.png" alt="Caribbean Tours Logo">
+        <h1>Discover the Caribbean with Us</h1>
+    </header>
+
+    <!-- Navigation -->
+    <nav>
+        <a href="#home">Home</a>
+        <a href="#about">About Us</a>
+        <a href="#destinations">Cruise Destinations</a>
+        <a href="#packages">Cruise Packages</a>
+        <a href="#resources">Travel Resources</a>
+    </nav>
+
+    <!-- Main Content -->
+    <div class="container">
+
+        <!-- Home Section -->
+        <section id="home">
+            <h2>Welcome to Caribbean Tours</h2>
+            <p>For over 20 years, Caribbean Tours has been providing unforgettable travel experiences across the beautiful Caribbean islands. From pristine beaches to vibrant cultures, we help you explore the Caribbean in style and comfort.</p>
+            <p>Our mission is to bring world-class cruises and travel services to you, whether you're seeking adventure, relaxation, or luxury. Join us and make your dream Caribbean vacation a reality!</p>
+        </section>
+
+        <!-- About Us Section -->
+        <section id="about">
+            <h2>About Us</h2>
+            <p>Founded in 2003 in Jamaica, Caribbean Tours has grown from a small cruise agency to a leading travel company in the region. We specialize in:</p>
+            <ul>
+                <li>Customizable cruise packages</li>
+                <li>Luxury and family-friendly experiences</li>
+                <li>Expert travel advice and planning</li>
+                <li>Exclusive shore excursions</li>
+            </ul>
+            <p>Our dedicated team ensures every journey is smooth, safe, and memorable.</p>
+        </section>
+
+        <!-- Cruise Destinations Section -->
+        <section id="destinations">
+            <h2>Cruise Destinations</h2>
+            <p>We offer cruises to some of the Caribbean's most stunning destinations:</p>
+            <ul>
+                <li>The Bahamas – turquoise waters and sandy beaches</li>
+                <li>Jamaica – reggae, culture, and natural beauty</li>
+                <li>Puerto Rico – historical charm and vibrant cities</li>
+                <li>Barbados – luxury resorts and lively nightlife</li>
+                <li>Saint Lucia – volcanic beaches and lush landscapes</li>
+                <li>Antigua & Barbuda – idyllic islands for relaxation</li>
+            </ul>
+        </section>
+
+        <!-- Cruise Packages Section -->
+        <section id="packages">
+            <h2>Cruise Packages</h2>
+            <p>Our packages are designed to suit every type of traveler:</p>
+            <ul>
+                <li>All-Inclusive Caribbean Cruises</li>
+                <li>Romantic Getaways</li>
+                <li>Family Adventure Cruises</li>
+                <li>Luxury VIP Packages</li>
+            </ul>
+            <a href="#contact" class="btn">Contact Us for Packages</a>
+        </section>
+
+        <!-- Travel Resources Section -->
+        <section id="resources">
+            <h2>Travel Resources</h2>
+            <p>Make the most of your Caribbean adventure with our travel tips:</p>
+            <ul>
+                <li>Travel guides & itineraries</li>
+                <li>Visa & passport information</li>
+                <li>Health & safety guidelines</li>
+                <li>Weather & seasonal insights</li>
+            </ul>
+        </section>
+
+        <!-- Contact & Reviews Section -->
+        <section id="contact">
+            <h2>Contact & Traveler Reviews</h2>
+            <p>Email us anytime at: <a href="mailto:info@caribbeantours.com">info@caribbeantours.com</a></p>
+            <p>Read feedback from our past travelers: <a href="past-travelers-comments.html" class="btn">Traveler Comments</a></p>
+        </section>
+
+    </div>
+
+    <!-- Footer -->
+    <footer>
+        <p>&copy; 2025 Caribbean Tours. All Rights Reserved. | <a href="mailto:info@caribbeantours.com">Contact Us</a></p>
+    </footer>
+
+</body>
+</html>
